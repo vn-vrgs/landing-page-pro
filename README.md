@@ -9,7 +9,9 @@ En esta ocasiòn implemnente un Lading Page Profesional.
 - Link Repository
   - https://github.com/vn-vrgs/landing-page-pro.git
 - Link Deploy
-  - 
+  - https://vn-vrgs.github.io/landing-page-pro
+ 
+  
  
   
   
