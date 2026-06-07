@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WildLife -Fotografía de Naturaleza</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar__logo">
+      <div class="logo-mark">
+        <span class="logo-circle"></span>
+        <span class="logo-text">Wild<em>Life</em></span>
+      </div>
+    </div>
+
+    <ul class="sidebar__links">
+      <li><a href="#inicio"    class="nav-link active"><span class="nav-icon">◎</span> Inicio</a></li>
+      <li><a href="#galeria"   class="nav-link"><span class="nav-icon">◈</span> Galería</a></li>
+      <li><a href="#sobre"     class="nav-link"><span class="nav-icon">◇</span> Sobre mí</a></li>
+      <li><a href="#servicios" class="nav-link"><span class="nav-icon">◆</span> Servicios</a></li>
+      <li><a href="#contacto"  class="nav-link"><span class="nav-icon">◉</span> Contacto</a></li>
+    </ul>
+
+    <div class="sidebar__tagline">
+      <p>Capturando el mundo<br/>un fotograma a la vez.</p>
+    </div>
+  </nav>
+
+  <header class="topbar">
+    <div class="topbar__logo">Wild<em>Life</em></div>
+    <nav class="topbar__nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#galeria">Galería</a>
+      <a href="#sobre">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+
+  <main class="main-content">
+
+    <section class="hero" id="inicio">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Fotografía de naturaleza</p>
+        <h1 class="hero__title">La belleza<br/><em>existe</em><br/>en silencio.</h1>
+        <p class="hero__sub">Exploramos bosques, montañas y océanos para traerte imágenes que detienen el tiempo.</p>
+        <a href="#galeria" class="btn-primary">Ver Galería</a>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__img-wrap">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80" alt="Bosque niebla" />
+          <div class="hero__badge">+240 fotos</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="galeria">
+      <div class="section-header">
+        <span class="section-tag">Colección 2026</span>
+        <h2>Galería</h2>
+        <p>Pasa el cursor sobre cada imagen para descubrir su color.</p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-item gallery-item--tall">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Montaña nevada" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Sierra Nevada</span>
+            <span class="gallery-cat">Montañas</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80" alt="Bosque luz" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Luz de otoño</span>
+            <span class="gallery-cat">Bosques</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?w=600&q=80" alt="Océano atardecer" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Horizonte dorado</span>
+            <span class="gallery-cat">Océanos</span>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide">
+          <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=900&q=80" alt="Lago montaña" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Lago espejo</span>
+            <span class="gallery-cat">Lagos</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=80" alt="Valle brumoso" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Valle brumoso</span>
+            <span class="gallery-cat">Paisajes</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80" alt="Cascada" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Cascada viva</span>
+            <span class="gallery-cat">Agua</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="about-grid">
+        <div class="about-img-col">
+          <div class="about-img-stack">
+            <img src="https://images.unsplash.com/photo-1452579851567-34c773f5aa99?w=500&q=80" alt="Fotógrafo naturaleza" class="about-img about-img--back" />
+            <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=400&q=80" alt="Cámara equipo" class="about-img about-img--front" />
+          </div>
+        </div>
+        <div class="about-text-col">
+          <span class="section-tag">Mi historia</span>
+          <h2>Sobre mí</h2>
+          <p>Llevo más de doce años recorriendo paisajes remotos con mi cámara. Mi trabajo nació de una convicción simple: la naturaleza merece ser vista con respeto y asombro.</p>
+          <p>Cada expedición es una conversación silenciosa con el entorno. Espero la luz correcta, el instante exacto, para que cada fotografía cuente una historia que las palabras no pueden.</p>
+          <div class="about-stats">
+            <div class="stat"><strong>12+</strong><span>Años</span></div>
+            <div class="stat"><strong>38</strong><span>Países</span></div>
+            <div class="stat"><strong>240+</strong><span>Fotos</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="servicios">
+      <div class="section-header section-header--light">
+        <span class="section-tag">¿Qué ofrezco?</span>
+        <h2>Servicios</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏔️</div>
+          <h3>Expediciones</h3>
+          <p>Fotografía en locaciones remotas. Coordino viajes a destinos naturales exclusivos.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🖼️</div>
+          <h3>Impresiones</h3>
+          <p>Impresión de alta calidad en papel fine-art o lienzo. Tamaños personalizados.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📷</div>
+          <h3>Talleres</h3>
+          <p>Aprende técnicas de fotografía de naturaleza en grupos pequeños y personalizados.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🌐</div>
+          <h3>Licencias</h3>
+          <p>Licencia imágenes de mi archivo para tu proyecto editorial o comercial.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="logo-mark logo-mark--light">
+          <span class="logo-circle"></span>
+          <span class="logo-text">Wild<em>Life</em></span>
+        </div>
+        <p>Fotografía de naturaleza<br/>que cuenta historias.</p>
+      </div>
+
+      <div class="footer__contact">
+        <h4>Contacto</h4>
+        <ul>
+          <li>📧 <a href="mailto:hola@lensart.cl">hola@wildlife.cl</a></li>
+          <li>📞 <a href="tel:+56912345678">+56 9 1234 5678</a></li>
+          <li>📍 Santiago, Chile</li>
+        </ul>
+      </div>
+
+      <div class="footer__social">
+        <h4>Redes sociales</h4>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            Facebook
+          </a>
+          <a href="#" class="social-btn" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.27-5.38 1.27-5.38s-.32-.65-.32-1.61c0-1.51.88-2.64 1.97-2.64.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.64-.26 1.09.54 1.97 1.6 1.97 1.92 0 3.21-2.45 3.21-5.36 0-2.21-1.49-3.76-3.62-3.76-2.47 0-3.92 1.85-3.92 3.77 0 .75.28 1.55.64 1.98.07.09.08.16.06.25-.07.27-.21.87-.24 1-.04.16-.13.2-.3.12-1.12-.52-1.82-2.17-1.82-3.49 0-2.84 2.06-5.44 5.94-5.44 3.12 0 5.54 2.22 5.54 5.19 0 3.1-1.95 5.59-4.66 5.59-.91 0-1.77-.47-2.06-1.03l-.56 2.09c-.2.79-.75 1.77-1.12 2.37.84.26 1.73.4 2.65.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            Pinterest
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.94 1.96C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 001.94-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            YouTube
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__nav">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#sobre">Sobre mí</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 LensArt · Todos los derechos reservados · Santiago, Chile</p>
+    </div>
+  </footer>
+
+</body>
+</html>
