@@ -7,7 +7,7 @@ incluye Flexbox, Css Grid, Media Query.
 En esta ocasiòn implemnente un Lading Page Profesional.
 
 - Link Repository
-  - 
+  - https://github.com/vn-vrgs/landing-page-pro.git
 - Link Deploy
   - 
  
